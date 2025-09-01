@@ -1,0 +1,94 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&family=Poppins:wght@400;700&display=swap');
+
+:root {
+  --color-green: #7ba892;
+  --color-blue: #8ba3b8;
+  --color-light-green: #a8c4b0;
+  --color-light-blue: #b8c9d4;
+  --color-white: #ffffff;
+  --color-gray: #6c757d;
+  --color-light-gray: #f8f9fa;
+  --color-dark-gray: #495057;
+  --color-gradient-main: linear-gradient(135deg, #7ba892 0%, #8ba3b8 100%);
+  --color-gradient-alt: linear-gradient(135deg, #8ba3b8 0%, #b8c9d4 100%);
+  --font-main: 'Poppins', 'Nunito', Arial, sans-serif;
+  --radius-lg: 2.2rem;
+  --radius-md: 1.2rem;
+  --shadow-main: 0 4px 24px 0 rgba(139, 163, 184, 0.15);
+  font-family: var(--font-main);
+  color-scheme: light;
+  color: var(--color-dark-gray);
+  background: var(--color-light-gray);
+  min-height: 100vh;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--color-light-gray);
+  font-family: var(--font-main);
+  color: var(--color-dark-gray);
+  letter-spacing: 0.01em;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+.card {
+  padding: 2em;
+}
+
+#app {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1rem 1rem 1rem;
+  min-height: 100vh;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}
